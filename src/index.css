@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@layer base {
+  body {
+    @apply bg-fw-black text-fw-white font-sans antialiased overflow-x-hidden selection:bg-fw-red selection:text-fw-white;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-fw-black;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-fw-dark border border-fw-red/20 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-fw-red;
+  }
+}
+@layer utilities {
+  .text-stroke {
+    -webkit-text-stroke: 1px theme('colors.fw.white');
+    color: transparent;
+  }
+  .text-stroke-gold {
+    -webkit-text-stroke: 1px theme('colors.fw.gold');
+    color: transparent;
+  }
+  .text-stroke-red {
+    -webkit-text-stroke: 1px theme('colors.fw.red');
+    color: transparent;
+  }
+  .glow-red {
+    box-shadow: 0 0 40px -10px theme('colors.fw.red');
+  }
+  .glow-gold {
+    box-shadow: 0 0 40px -10px theme('colors.fw.gold');
+  }
+  .glass {
+    @apply bg-fw-black/60 backdrop-blur-md border border-fw-white/10;
+  }
+}
